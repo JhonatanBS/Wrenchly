@@ -15,7 +15,7 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 
 @Composable
-fun VehicleInfoCard(
+fun ContentCard(
     modifier: Modifier = Modifier,
     paddingHorizontal: Dp = 20.dp,
     paddingVertical: Dp = 20.dp,
