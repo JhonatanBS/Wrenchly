@@ -9,6 +9,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.example.wrenchly.ui.components.MaintenanceAlertCard
+import com.example.wrenchly.ui.components.QuickActionsSection
 import com.example.wrenchly.ui.components.ScreenContainer
 import com.example.wrenchly.ui.components.UserProfile
 import com.example.wrenchly.ui.components.VehicleDropdown
@@ -47,5 +48,7 @@ fun HomeScreen() {
             startValue = "40.100 km",
             endValue = "50.100 km"
         )
+
+        QuickActionsSection(onClick = {})
     }
 }
