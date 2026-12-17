@@ -96,6 +96,6 @@ fun MaintenanceAlertCard(
             )
         }
 
-        WorkshopActionsButton()
+        WorkshopActionsButton(text = "Agendar na oficina", onClick = {})
     }
 }
