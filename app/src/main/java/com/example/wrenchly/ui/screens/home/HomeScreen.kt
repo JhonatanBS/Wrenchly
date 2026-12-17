@@ -8,6 +8,8 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
+import com.example.wrenchly.R
+import com.example.wrenchly.ui.components.CategoryIcon
 import com.example.wrenchly.ui.components.MaintenanceAlertCard
 import com.example.wrenchly.ui.components.QuickActionsSection
 import com.example.wrenchly.ui.components.ScreenContainer
@@ -50,5 +52,7 @@ fun HomeScreen() {
         )
 
         QuickActionsSection(onClick = {})
+
+        CategoryIcon(icon = R.drawable.ic_wrenchly)
     }
 }
