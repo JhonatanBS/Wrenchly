@@ -8,6 +8,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
+import com.example.wrenchly.ui.components.MaintenanceAlertCard
 import com.example.wrenchly.ui.components.ScreenContainer
 import com.example.wrenchly.ui.components.UserProfile
 import com.example.wrenchly.ui.components.VehicleDropdown
@@ -35,6 +36,16 @@ fun HomeScreen() {
             licensePlate = "BRA2E19",
             mileage = "48.213",
             lastMileageUpdate = "22 nov 2026"
+        )
+
+        MaintenanceAlertCard(
+            modifier = Modifier
+                .padding(bottom = 26.dp),
+            dueDate = "até 14 dez 2026",
+            serviceName = "Troca de óleo e filtro",
+            serviceDescription = "Óleo 5W30 síntetico faltam 1887 km",
+            startValue = "40.100 km",
+            endValue = "50.100 km"
         )
     }
 }

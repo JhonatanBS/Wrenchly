@@ -28,7 +28,7 @@ fun ContentCard(
         color = backgroundColor,
         border = BorderStroke(
             1.dp,
-            MaterialTheme.colorScheme.primary
+            backgroundColor
         )
     ) {
         Column(
