@@ -8,11 +8,10 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
-import com.example.wrenchly.R
-import com.example.wrenchly.ui.components.CategoryIcon
 import com.example.wrenchly.ui.components.MaintenanceAlertCard
 import com.example.wrenchly.ui.components.QuickActionsSection
 import com.example.wrenchly.ui.components.ScreenContainer
+import com.example.wrenchly.ui.components.ServiceHistoryItem
 import com.example.wrenchly.ui.components.UserProfile
 import com.example.wrenchly.ui.components.VehicleDropdown
 import com.example.wrenchly.ui.components.VehicleInfoCard
@@ -53,6 +52,10 @@ fun HomeScreen() {
 
         QuickActionsSection(onClick = {})
 
-        CategoryIcon(icon = R.drawable.ic_wrenchly)
+        ServiceHistoryItem(
+            serviceDate = "Último serviço 22 nov. 2026",
+            serviceName = "Alinhamento e balanceamento",
+            servicePrice = "R$ 80,00"
+        )
     }
 }
