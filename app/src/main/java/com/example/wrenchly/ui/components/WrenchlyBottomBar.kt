@@ -1,5 +1,6 @@
 package com.example.wrenchly.ui.components
 
+import androidx.compose.foundation.layout.size
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.NavigationBar
@@ -7,7 +8,9 @@ import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.NavigationBarItemDefaults
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.unit.dp
 import com.example.wrenchly.R
 import com.example.wrenchly.ui.navigation.NavigationItem
 
@@ -21,6 +24,7 @@ fun WrenchlyBottomBar(navigationItem: String, currentNavigation: (String) -> Uni
             onClick = { currentNavigation(NavigationItem.HOME) },
             icon = {
                 Icon(
+                    modifier = Modifier.size(20.dp),
                     painter = painterResource(R.drawable.ic_home),
                     contentDescription = "Home"
                 )
@@ -36,6 +40,7 @@ fun WrenchlyBottomBar(navigationItem: String, currentNavigation: (String) -> Uni
             onClick = { currentNavigation(NavigationItem.HISTORY) },
             icon = {
                 Icon(
+                    modifier = Modifier.size(20.dp),
                     painter = painterResource(R.drawable.ic_history),
                     contentDescription = "Histórico"
                 )
@@ -51,6 +56,7 @@ fun WrenchlyBottomBar(navigationItem: String, currentNavigation: (String) -> Uni
             onClick = { currentNavigation(NavigationItem.ADD) },
             icon = {
                 Icon(
+                    modifier = Modifier.size(20.dp),
                     painter = painterResource(R.drawable.ic_add),
                     contentDescription = "Adicionar"
                 )
@@ -66,6 +72,7 @@ fun WrenchlyBottomBar(navigationItem: String, currentNavigation: (String) -> Uni
             onClick = { currentNavigation(NavigationItem.NOTIFICATION) },
             icon = {
                 Icon(
+                    modifier = Modifier.size(20.dp),
                     painter = painterResource(R.drawable.ic_notification),
                     contentDescription = "Lembretes"
                 )
@@ -81,6 +88,7 @@ fun WrenchlyBottomBar(navigationItem: String, currentNavigation: (String) -> Uni
             onClick = { currentNavigation(NavigationItem.COSTS) },
             icon = {
                 Icon(
+                    modifier = Modifier.size(20.dp),
                     painter = painterResource(R.drawable.ic_costs),
                     contentDescription = "Gastos"
                 )
