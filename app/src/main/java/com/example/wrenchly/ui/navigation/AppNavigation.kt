@@ -13,6 +13,7 @@ import androidx.navigation.compose.rememberNavController
 import com.example.wrenchly.ui.components.WrenchlyBottomBar
 import com.example.wrenchly.ui.screens.add.AddScreen
 import com.example.wrenchly.ui.screens.costs.CostsScreen
+import com.example.wrenchly.ui.screens.garage.GarageScreen
 import com.example.wrenchly.ui.screens.history.HistoryScreen
 import com.example.wrenchly.ui.screens.home.HomeScreen
 import com.example.wrenchly.ui.screens.notification.NotificationScreen
@@ -27,16 +28,18 @@ fun AppNavigation() {
 
     Scaffold(
         bottomBar = {
-            WrenchlyBottomBar(
-                navigationItem = currentRoute ?: NavigationItem.HOME,
-                currentNavigation = { route ->
-                    navController.navigate(route) {
-                        launchSingleTop =
-                            true // Prevents duplicate destinations at the top of the back stack.
-                        restoreState = true // Restores the destination's previous state.
+            if (currentRoute in NavigationItem.bottomBarItems) {
+                WrenchlyBottomBar(
+                    navigationItem = currentRoute ?: NavigationItem.HOME,
+                    currentNavigation = { route ->
+                        navController.navigate(route) {
+                            launchSingleTop =
+                                true // Prevents duplicate destinations at the top of the back stack.
+                            restoreState = true // Restores the destination's previous state.
+                        }
                     }
-                }
-            )
+                )
+            }
         }
     ) { innerPadding ->
 
@@ -46,7 +49,10 @@ fun AppNavigation() {
             modifier = Modifier.padding(innerPadding)
         ) {
             composable(route = NavigationItem.HOME) {
-                HomeScreen(viewModel = viewModel())
+                HomeScreen(
+                    viewModel = viewModel(),
+                    navigateToNotifications =
+                        { navController.navigate(NavigationItem.NOTIFICATION) })
             }
 
             composable(route = NavigationItem.HISTORY) {
@@ -63,6 +69,10 @@ fun AppNavigation() {
 
             composable(route = NavigationItem.COSTS) {
                 CostsScreen()
+            }
+
+            composable(route = NavigationItem.GARAGE) {
+                GarageScreen()
             }
         }
     }

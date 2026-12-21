@@ -6,4 +6,13 @@ object NavigationItem {
     const val ADD = "add"
     const val NOTIFICATION = "notification"
     const val COSTS = "costs"
+    const val GARAGE = "garage"
+
+    val bottomBarItems = setOf(
+        HOME,
+        HISTORY,
+        ADD,
+        GARAGE,
+        COSTS
+    )
 }

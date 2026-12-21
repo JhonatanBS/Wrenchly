@@ -68,17 +68,17 @@ fun WrenchlyBottomBar(navigationItem: String, currentNavigation: (String) -> Uni
         )
 
         NavigationBarItem(
-            selected = navigationItem == NavigationItem.NOTIFICATION,
-            onClick = { currentNavigation(NavigationItem.NOTIFICATION) },
+            selected = navigationItem == NavigationItem.GARAGE,
+            onClick = { currentNavigation(NavigationItem.GARAGE) },
             icon = {
                 Icon(
                     modifier = Modifier.size(20.dp),
-                    painter = painterResource(R.drawable.ic_notification),
-                    contentDescription = "Lembretes"
+                    painter = painterResource(R.drawable.ic_garage),
+                    contentDescription = "Garage"
                 )
             },
             label = {
-                Text("Lembretes")
+                Text("Garagem")
             },
             colors = navigationItemColors()
         )
