@@ -11,6 +11,7 @@ import androidx.compose.material3.Surface
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
 import com.example.wrenchly.R
@@ -37,7 +38,8 @@ fun HomeScreen(viewModel: HomeViewModel, navigateToNotifications: () -> Unit) {
             )
 
             Surface(
-                onClick = navigateToNotifications
+                onClick = navigateToNotifications,
+                color = Color.Transparent
             ) {
                 Icon(
                     modifier = Modifier.size(24.dp),

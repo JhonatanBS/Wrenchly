@@ -1,6 +1,7 @@
 package com.example.wrenchly.ui.navigation
 
 import android.app.Activity
+import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
 import androidx.compose.runtime.Composable
@@ -41,6 +42,7 @@ fun AppNavigation() {
 
     SystemStatusBar {
         Scaffold(
+            contentWindowInsets = WindowInsets(0, 0, 0, 0),
             bottomBar = {
                 if (currentRoute in NavigationItem.bottomBarItems) {
                     WrenchlyBottomBar(
