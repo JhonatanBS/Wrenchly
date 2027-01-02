@@ -14,6 +14,7 @@ import androidx.compose.ui.unit.dp
 
 @Composable
 fun CategoryIcon(
+    modifier: Modifier = Modifier,
     icon: Int
 ) {
     Surface(
@@ -25,7 +26,7 @@ fun CategoryIcon(
             contentAlignment = Alignment.Center
         ) {
             Icon(
-                modifier = Modifier.size(24.dp),
+                modifier = modifier.size(24.dp),
                 painter = painterResource(icon),
                 contentDescription = null,
                 tint = MaterialTheme.colorScheme.primary
