@@ -8,6 +8,7 @@ import com.example.wrenchly.ui.components.ScreenHeader
 fun GarageScreen() {
     ScreenContainer {
         ScreenHeader(
+            showBackButton = false,
             onGoBackClick = {}
         )
     }
