@@ -25,7 +25,8 @@ fun MaintenanceAlertCard(
 ) {
     ContentCard(
         modifier = modifier,
-        backgroundColor = MaterialTheme.colorScheme.onPrimary
+        backgroundColor = MaterialTheme.colorScheme.onPrimary,
+        borderColor = MaterialTheme.colorScheme.outline
     ) {
         Row(
             modifier = Modifier

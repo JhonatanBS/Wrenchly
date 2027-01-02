@@ -20,6 +20,7 @@ fun ContentCard(
     paddingHorizontal: Dp = 20.dp,
     paddingVertical: Dp = 20.dp,
     backgroundColor: Color = MaterialTheme.colorScheme.primary,
+    borderColor: Color = MaterialTheme.colorScheme.primary,
     content: @Composable ColumnScope.() -> Unit
 ) {
     Surface(
@@ -28,7 +29,7 @@ fun ContentCard(
         color = backgroundColor,
         border = BorderStroke(
             1.dp,
-            backgroundColor
+            borderColor
         )
     ) {
         Column(

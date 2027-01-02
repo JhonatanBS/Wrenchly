@@ -23,7 +23,8 @@ fun VehicleStatusCard(
     ContentCard(
         paddingHorizontal = 16.dp,
         paddingVertical = 20.dp,
-        backgroundColor = MaterialTheme.colorScheme.onSecondary
+        backgroundColor = MaterialTheme.colorScheme.onSecondary,
+        borderColor = MaterialTheme.colorScheme.outline
     ) {
         Row() {
             CategoryIcon(icon)
@@ -69,7 +70,5 @@ fun VehicleStatusCard(
             }
             StatusIndicator(maintenanceStatus)
         }
-
-
     }
 }

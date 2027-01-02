@@ -21,6 +21,7 @@ fun ServiceHistoryItem(
 ) {
     ContentCard(
         backgroundColor = MaterialTheme.colorScheme.onPrimary,
+        borderColor = MaterialTheme.colorScheme.outline,
         paddingVertical = 15.dp,
         paddingHorizontal = 15.dp,
     ) {
